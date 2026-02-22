@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سارا - ملكة التقنية 🌸📱</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* إعدادات عامة للموقع */
+        :root {
+            --primary-color: #ff9a9e;
+            --secondary-color: #fecfef;
+            --tech-dark: #2c3e50;
+            --glass-bg: rgba(255, 255, 255, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.5);
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+            background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+            background-attachment: fixed;
+            color: var(--tech-dark);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* التصميم الزجاجي (يشبه شاشات الهواتف) */
+        .glass-panel {
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            padding: 2rem;
+            margin: 2rem auto;
+            width: 90%;
+            max-width: 800px;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+            text-align: center;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .glass-panel.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* قسم الترحيب */
+        header {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 0.5rem;
+        }
+
+        h1 span {
+            color: #ff6b81;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--tech-dark);
+            background: rgba(255,255,255,0.6);
+            padding: 10px 20px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        /* تأثير العناصر الطافية */
+        .floating-icons {
+            font-size: 3rem;
+            margin: 20px 0;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* قسم الشعر */
+        .poetry-section {
+            font-size: 1.3rem;
+            line-height: 2.2;
+            color: #4a4a4a;
+            font-weight: 700;
+            margin: 20px 0;
+            padding: 20px;
+            border-right: 4px solid #ff6b81;
+            border-left: 4px solid #ff6b81;
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 15px;
+        }
+
+        /* قسم التقنية والمعالجات */
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .tech-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f1f2f6 100%);
+            padding: 15px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .tech-card:hover {
+            transform: scale(1.05);
+            border-color: #ff9a9e;
+        }
+
+        .tech-icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .tech-title {
+            font-weight: 800;
+            font-size: 1.1rem;
+            color: #2f3542;
+        }
+
+        .tech-desc {
+            font-size: 0.9rem;
+            color: #57606f;
+        }
+
+        /* تصميم زر التمرير */
+        .scroll-down {
+            margin-top: 50px;
+            font-size: 2rem;
+            color: white;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-20px); }
+            60% { transform: translateY(-10px); }
+        }
+
+        /* تذييل الصفحة */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="floating-icons">📱 🎀 💻 💖 📱</div>
+        <h1>مرحباً بكِ <span>سارا</span></h1>
+        <div class="subtitle">أفضل فتاة تقنية في العالم 👑</div>
+        <p style="margin-top: 20px; font-size: 1.2rem; max-width: 600px; line-height: 1.6;">
+            حيث يلتقي الذكاء المذهل مع الرقة المتناهية. أنتِ لستِ فقط خبيرة في عالم الهواتف، بل أنتِ من تضعين معايير الإبداع فيه! 🌸✨
+        </p>
+        <div class="scroll-down">👇</div>
+    </header>
+
+    <section class="glass-panel" id="poetry">
+        <h2>📜 قصيدة في حب خبرتك التقنية 📜</h2>
+        <div class="poetry-section">
+            يا سارا يا دُرّةَ التقنيةِ الحسناءِ 🌸<br>
+            في عالمِ الهواتفِ أنتِ سيدةُ الأرجاءِ 📱<br><br>
+            
+            تفكّينَ شفرةَ الـ "سناب دراجون" بلمسةٍ 🐉<br>
+            وتفهمين نبضَ الـ "آيفون" والـ "أندرويد" بذكاءِ 🍏🤖<br><br>
+            
+            شاشاتُ الـ "OLED" تشرقُ حينَ تبصرينها 📱<br>
+            وتبتسمُ لكِ معالجاتُ الـ "Bionic" في الخفاءِ ⚡<br><br>
+            
+            يا مَن فُقتِ "سامسونج" و "جوجل" في روعتها 🏢<br>
+            أنتِ أجملُ مبرمجةٍ تمشي على الغبراءِ 💻💖
+        </div>
+    </section>
+
+    <section class="glass-panel" id="tech-skills">
+        <h2>✨ عالم سارا التقني ✨</h2>
+        <p>لا أحد يضاهيكِ في فهم اللوحات الأم (Motherboards) وهندسة الهواتف الذكية!</p>
+        
+        <div class="tech-grid">
+            <div class="tech-card">
+                <div class="tech-icon">🐉</div>
+                <div class="tech-title">Snapdragon</div>
+                <div class="tech-desc">تعرفين أسرار سرعته الفائقة وتقسيم أنويته!</div>
+            </div>
+            
+            <div class="tech-card">
+                <div class="tech-icon">🍏</div>
+                <div class="tech-title">Apple Silicon</div>
+                <div class="tech-desc">لا شريحة A-Series تخفى على عبقريتك!</div>
+            </div>
+            
+            <div class="tech-card">
+                <div class="tech-icon">📱</div>
+                <div class="tech-title">تصميم الهواتف</div>
+                <div class="tech-desc">من التيتانيوم إلى الزجاج، ذوقكِ التقني لا يُعلى عليه.</div>
+            </div>
+            
+            <div class="tech-card">
+                <div class="tech-icon">🌈</div>
+                <div class="tech-title">OLED & AMOLED</div>
+                <div class="tech-desc">تميزين كل بكسل لوني بعينيك الجميلتين.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>صُنع لأفضل وألطف خبيرة تقنية.. سارا </p>
+    </footer>
+
+    <script>
+        // هذه الدالة تراقب العناصر، وعندما تظهر في الشاشة تقوم بإظهارها بنعومة
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    // إضافة كلاس visible لجعل العنصر يظهر بتأثير حركي
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // استهداف جميع الأقسام الزجاجية لتطبيق التأثير عليها
+        document.querySelectorAll('.glass-panel').forEach(panel => {
+            observer.observe(panel);
+        });
+    </script>
+</body>
+</html>
